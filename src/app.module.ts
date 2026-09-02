@@ -5,19 +5,22 @@ import { ProductsModule } from './products/products.module';
 import { CommonModule } from './common/common.module';
 
 @Module({
-  imports: [ 
+  imports: [
     ConfigModule.forRoot(),
+
     TypeOrmModule.forRoot({
       type: 'postgres',
       host: process.env.DB_HOST,
-      port: +(process.env.DB_PORT ?? 5432),
+      port: +process.env.DB_PORT,
       database: process.env.DB_NAME,
       username: process.env.DB_USERNAME,
-      password: process.env.DB_PASSWORD,
+      password: process.env.DB_PASSWORD,      
       autoLoadEntities: true,
-      synchronize:true,
+      synchronize: true,
     }),
+
     ProductsModule,
+
     CommonModule,
   ],
 })
