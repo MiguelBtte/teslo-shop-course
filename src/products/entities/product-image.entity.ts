@@ -2,7 +2,7 @@ import { Column, Entity, ManyToOne, PrimaryGeneratedColumn } from "typeorm";
 import { Product } from "./product.entity";
 
 
-@Entity({ name: 'product-' })
+@Entity({ name: 'product_image' })
 export class ProductImage{
     @PrimaryGeneratedColumn()
     id:number;
