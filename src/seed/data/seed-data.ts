@@ -42,6 +42,12 @@ export const initialData: SeedData = {
             fullName: "Mike2",
             password: bcrypt.hashSync( "123Abc", 10 ),
             roles: ['user']
+        },
+        {
+            email: "mikentosh@mikentosh.com",
+            fullName: "Mickey",
+            password: bcrypt.hashSync( "Pepe123", 10 ),
+            roles: ['admin']
         }
     ],
     products: [
